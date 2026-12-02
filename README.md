@@ -5,6 +5,25 @@ A simple billing project. The billing logic is written in **C**, and a clean web
 
 🔗 **Live Project:** https://billbuddy-docs.vercel.app
 
+## Changelog – BillBuddy v2.0.0
+
+- Redesigned the complete onboarding flow.
+- Added a new welcome / start page.
+- Added searchable, animated business category selection.
+- Expanded support to 40+ business categories.
+- Added user profile and business name setup.
+- Added category-specific example products.
+- Added product search functionality.
+- Added editable GST options.
+- Removed Restaurant and Grocery-only restrictions.
+- Removed Two Account Support.
+- Replaced gradients with a single accent colour.
+- Improved light and dark modes.
+- Added smoother animations and transitions.
+- Improved rounded corners and overall UI consistency.
+- Enhanced responsive design and user experience.
+- App is in Development meanwhile you can Experience     Webpage.
+
 ## ✨ Features
 - Choose **Grocery Store** or **Restaurant**
 - Example items for both, **editable prices** and option to **add new items**
@@ -55,4 +74,3 @@ Bugs or issues? Or More Suggestions? Email: sohampednekar2710@gmail.com
 ## 🤝 Collaborators
 @raneatharva2023 and @OgStrappedScarf74
 
-## Will Add editable GST and and Fix some issues in Upcoming Update Stay Tuned!
