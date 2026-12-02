@@ -22,7 +22,7 @@ A simple billing project. The billing logic is written in **C**, and a clean web
 - Added smoother animations and transitions.
 - Improved rounded corners and overall UI consistency.
 - Enhanced responsive design and user experience.
-- App is in Development meanwhile you can Experience     Webpage.
+- App is in Development meanwhile you can Experience     Webpage.(Print Bill Function doesn't work in App (in development)).
 
 ## ✨ Features
 - User can choose His/Her business from 40+ categories.
