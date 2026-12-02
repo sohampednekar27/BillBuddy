@@ -25,15 +25,14 @@ A simple billing project. The billing logic is written in **C**, and a clean web
 - App is in Development meanwhile you can Experience     Webpage.
 
 ## ✨ Features
-- Choose **Grocery Store** or **Restaurant**
+- User can choose His/Her business from 40+ categories.
 - Example items for both, **editable prices** and option to **add new items**
 - **Counter / Home Delivery** (address + delivery charges)
 - **Cash / UPI** payment (UPI Id or Transaction Id)
 - Simple **black & white printable bill** with Thank You message
 - **Stock Manager** (separate for Grocery and Restaurant)
 - **Today’s sales and Last 7 days sales** (separate data for each)
-- Up to **2 accounts** per store type
-- **Light, Dark and Glass** themes, works on PC and mobile
+- **Light, Dark themes, works on PC and mobile
 
 ## 🛠️ Languages Used
 | Language | Used for |
